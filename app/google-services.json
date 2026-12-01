@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "719530959446",
+    "project_id": "probandologinv1-8e7ff",
+    "storage_bucket": "probandologinv1-8e7ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719530959446:android:aca29013cc78e1e86611f7",
+        "android_client_info": {
+          "package_name": "com.iessanalberto.dam2.loginv1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUtxq9c-dLzjID2FFSLZWYhweuytdp05A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

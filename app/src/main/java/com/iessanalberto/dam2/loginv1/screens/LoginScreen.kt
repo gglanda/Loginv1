@@ -69,6 +69,15 @@ fun LoginBodyContent(modifier: Modifier, onLoginSuccess: () -> Unit) {
             ) {
                 Text(text = "Conectar")
             }
+
+            Button(enabled = loginState.usuario.isNotBlank() && loginState.password.isNotBlank()
+                ,onClick = {
+                    RegisterViewModel.otraConexion()
+                }
+
+            ) {
+                Text(text = "Register")
+            }
         }
 
         if (loginState.errorMessage.isNotBlank()){
